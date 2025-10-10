@@ -1,3 +1,4 @@
 Fichier
-ceci va être reset en mixed
-Ceci est un ligne en plus
+commit a+
+commit
+
